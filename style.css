@@ -1,0 +1,30 @@
+body {
+  background: #0d0d0d;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.app-container {
+  max-width: 420px;
+  margin: auto;
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+#response-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #262626;
+  border-radius: 8px;
+}
+
+#image-preview-box img {
+  margin-top: 20px;
+  max-width: 100%;
+  border-radius: 10px;
+  border: 2px solid red;
+}
